@@ -1,0 +1,1 @@
+rootProject.name = "ProyectoBase_RonaldoChavez_21_01_2026"
